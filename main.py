@@ -90,21 +90,21 @@ def main():
     visit1 = Visit(
         "Marcus",
         "Richardson",
-        "marcus.richardson@ecology.co.uk",
-        "01535650770",
+        "marcus.richardson@test.co.uk",
+        "000000000",
         "hand in documents",
         "test",
     )
-    # visit2 = Visit("Dave", "Wilky", "dave.wilky@ecology.co.uk", "01535650770", "say hello", "test1")
-    # visit3 = Visit("Mike", "Ailns", "mike.ailns@ecology.co.uk", "01535650770", "cos why not", "test")
+    # visit2 = Visit("Dave", "Wilky", "dave.wilky@test.co.uk", "00000000000", "say hello", "test1")
+    # visit3 = Visit("Mike", "Ailns", "mike.ailns@test.co.uk", "0000000000", "cos why not", "test")
     # print(visit1.load_file())
     # visit1.create_visit()
     # visit2.create_visit()
     # visit3.create_visit()
     # print(visit1.load_file())
-    # print(visit.end_visit("marcus.richardson@ecology.co.uk"))
+    # print(visit.end_visit("marcus.richardson@test.co.uk"))
     # print(visit1.load_file())
-    print(visit1.view_visit_details("dave.wilky@ecology.co.uk"))
+    print(visit1.view_visit_details("dave.wilky@test.co.uk"))
 
 
 if __name__ == "__main__":
